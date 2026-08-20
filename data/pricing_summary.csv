@@ -1,0 +1,2 @@
+ticker,spot,expiration,days_to_expiration,T_years,risk_free_rate,dividend_yield_q,calls_used_for_error,puts_used_for_error,calls_mse,calls_rmse,puts_mse,puts_rmse
+AAPL,311.3399963378906,2026-09-18,28.986173998090276,0.07941417530168697,0.03,0.003398855397738508,73,48,2.415954722217767,1.5543341732773448,0.3380147758128022,0.5813903815963953
